@@ -82,7 +82,7 @@
     "blend_weight": 0.95,
     "self_tuned": true,
     "calibration_games": 1325,
-    "calibration_updated": "2026-12-30T18:52:09.031682Z",
+    "calibration_updated": "2026-12-31T19:14:39.944173Z",
     "model_adds_value": false,
     "weight_at_ceiling": true,
     "moneyline_edge_band": {
@@ -98,5 +98,5 @@
       "reachable": true
     }
   },
-  "last_updated": "2026-12-31T00:07:48.200083Z"
+  "last_updated": "2026-12-31T19:14:39.953397Z"
 }
