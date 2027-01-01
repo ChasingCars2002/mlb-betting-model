@@ -1,16 +1,16 @@
 {
   "ytd": {
-    "total_bets": 975,
-    "wins": 473,
-    "losses": 495,
-    "pushes": 7,
-    "pending": 12,
-    "total_units_wagered": 1010.68,
-    "total_profit": 2.82,
-    "roi_pct": 0.28,
-    "brier_score": 0.2548,
-    "win_rate": 48.86,
-    "since": "2026-01-01"
+    "total_bets": 0,
+    "wins": 0,
+    "losses": 0,
+    "pushes": 0,
+    "pending": 0,
+    "total_units_wagered": 0,
+    "total_profit": 0.0,
+    "roi_pct": 0.0,
+    "brier_score": null,
+    "win_rate": 0.0,
+    "since": "2027-01-01"
   },
   "all_time": {
     "total_bets": 975,
@@ -27,16 +27,16 @@
   "by_bet_type": {
     "moneyline": {
       "ytd": {
-        "total_bets": 356,
-        "wins": 165,
-        "losses": 191,
+        "total_bets": 0,
+        "wins": 0,
+        "losses": 0,
         "pushes": 0,
-        "pending": 4,
-        "total_units_wagered": 476.53,
-        "total_profit": 18.87,
-        "roi_pct": 3.96,
-        "brier_score": 0.2502,
-        "win_rate": 46.35
+        "pending": 0,
+        "total_units_wagered": 0,
+        "total_profit": 0.0,
+        "roi_pct": 0.0,
+        "brier_score": null,
+        "win_rate": 0.0
       },
       "all_time": {
         "total_bets": 356,
@@ -53,16 +53,16 @@
     },
     "totals": {
       "ytd": {
-        "total_bets": 619,
-        "wins": 308,
-        "losses": 304,
-        "pushes": 7,
-        "pending": 8,
-        "total_units_wagered": 534.15,
-        "total_profit": -16.05,
-        "roi_pct": -3.0,
-        "brier_score": 0.2574,
-        "win_rate": 50.33
+        "total_bets": 0,
+        "wins": 0,
+        "losses": 0,
+        "pushes": 0,
+        "pending": 0,
+        "total_units_wagered": 0,
+        "total_profit": 0.0,
+        "roi_pct": 0.0,
+        "brier_score": null,
+        "win_rate": 0.0
       },
       "all_time": {
         "total_bets": 619,
@@ -98,5 +98,5 @@
       "reachable": true
     }
   },
-  "last_updated": "2026-12-31T19:14:39.953397Z"
+  "last_updated": "2027-01-01T01:30:19.867588Z"
 }
